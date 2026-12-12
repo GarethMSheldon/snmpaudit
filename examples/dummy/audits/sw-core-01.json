@@ -1,0 +1,775 @@
+{
+  "schema": "snmpaudit/1",
+  "host": "192.0.2.10",
+  "port": 161,
+  "audited_at": "2026-12-12T09:00:00",
+  "elapsed_s": 4.3,
+  "best_version": "v2c",
+  "versions": {
+    "v1": "OK",
+    "v2c": "OK",
+    "v3": "not tried"
+  },
+  "error": null,
+  "system": {
+    "name": "sw-core-01",
+    "descr": "Cisco IOS XE 17.9.4, C9300-48P",
+    "objid": "1.3.6.1.4.1.9.1.2066",
+    "uptime": "167 days, 23:57:00.00",
+    "location": "DC1 Row-A Rack-01",
+    "contact": "netops@example.com"
+  },
+  "vendor": "Cisco",
+  "inventory": [
+    {
+      "index": "1",
+      "name": "Cisco chassis",
+      "model": "C9300-48P",
+      "serial": "SN7049001493"
+    },
+    {
+      "index": "2",
+      "name": "PSU 1",
+      "model": "PWR-550-AC",
+      "serial": "SN1546696950"
+    },
+    {
+      "index": "3",
+      "name": "Fan tray 1",
+      "model": "FAN-T1",
+      "serial": "SN9333798503"
+    }
+  ],
+  "interfaces": [
+    {
+      "ifindex": 1,
+      "name": "Gi1/0/1",
+      "descr": "Gi1/0/1",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:0c:8c:7d:72"
+    },
+    {
+      "ifindex": 2,
+      "name": "Gi1/0/2",
+      "descr": "Gi1/0/2",
+      "alias": "IP phone 44",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:34:2c:d8:10"
+    },
+    {
+      "ifindex": 3,
+      "name": "Gi1/0/3",
+      "descr": "Gi1/0/3",
+      "alias": "NOC-desk-5",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:6f:77:0d:65"
+    },
+    {
+      "ifindex": 4,
+      "name": "Gi1/0/4",
+      "descr": "Gi1/0/4",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:d6:70:e5:8e"
+    },
+    {
+      "ifindex": 5,
+      "name": "Gi1/0/5",
+      "descr": "Gi1/0/5",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:03:51:d8:ae"
+    },
+    {
+      "ifindex": 6,
+      "name": "Gi1/0/6",
+      "descr": "Gi1/0/6",
+      "alias": "backup nic1",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:6e:ac:34:2f"
+    },
+    {
+      "ifindex": 7,
+      "name": "Gi1/0/7",
+      "descr": "Gi1/0/7",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:b7:b0:87:16"
+    },
+    {
+      "ifindex": 8,
+      "name": "Gi1/0/8",
+      "descr": "Gi1/0/8",
+      "alias": "mgmt",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:3f:c1:28:96"
+    },
+    {
+      "ifindex": 9,
+      "name": "Gi1/0/9",
+      "descr": "Gi1/0/9",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:b9:62:23:17"
+    },
+    {
+      "ifindex": 10,
+      "name": "Gi1/0/10",
+      "descr": "Gi1/0/10",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:94:28:77:33"
+    },
+    {
+      "ifindex": 11,
+      "name": "Gi1/0/11",
+      "descr": "Gi1/0/11",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:e8:ba:53:bd"
+    },
+    {
+      "ifindex": 12,
+      "name": "Gi1/0/12",
+      "descr": "Gi1/0/12",
+      "alias": "desk-1F-09",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:88:24:57:7d"
+    },
+    {
+      "ifindex": 13,
+      "name": "Gi1/0/13",
+      "descr": "Gi1/0/13",
+      "alias": "reception",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:c2:8a:70:a6"
+    },
+    {
+      "ifindex": 14,
+      "name": "Gi1/0/14",
+      "descr": "Gi1/0/14",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:1c:75:10:a1"
+    },
+    {
+      "ifindex": 15,
+      "name": "Gi1/0/15",
+      "descr": "Gi1/0/15",
+      "alias": "desk-4F-21",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:21:6c:a1:6c"
+    },
+    {
+      "ifindex": 16,
+      "name": "Gi1/0/16",
+      "descr": "Gi1/0/16",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:ca:ea:49:87"
+    },
+    {
+      "ifindex": 17,
+      "name": "Gi1/0/17",
+      "descr": "Gi1/0/17",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:86:db:cc:b9"
+    },
+    {
+      "ifindex": 18,
+      "name": "Gi1/0/18",
+      "descr": "Gi1/0/18",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:46:fc:2e:18"
+    },
+    {
+      "ifindex": 19,
+      "name": "Gi1/0/19",
+      "descr": "Gi1/0/19",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:4e:51:d8:20"
+    },
+    {
+      "ifindex": 20,
+      "name": "Gi1/0/20",
+      "descr": "Gi1/0/20",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:ef:80:05:3a"
+    },
+    {
+      "ifindex": 21,
+      "name": "Gi1/0/21",
+      "descr": "Gi1/0/21",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:88:ae:39:96"
+    },
+    {
+      "ifindex": 22,
+      "name": "Gi1/0/22",
+      "descr": "Gi1/0/22",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:e8:01:86:5b"
+    },
+    {
+      "ifindex": 23,
+      "name": "Gi1/0/23",
+      "descr": "Gi1/0/23",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:36:98:65:4e"
+    },
+    {
+      "ifindex": 24,
+      "name": "Gi1/0/24",
+      "descr": "Gi1/0/24",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:52:00:a5:fa"
+    },
+    {
+      "ifindex": 25,
+      "name": "Gi1/0/25",
+      "descr": "Gi1/0/25",
+      "alias": "desk-2F-14",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:b9:9d:7a:1d"
+    },
+    {
+      "ifindex": 26,
+      "name": "Gi1/0/26",
+      "descr": "Gi1/0/26",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:28:2b:f8:23"
+    },
+    {
+      "ifindex": 27,
+      "name": "Gi1/0/27",
+      "descr": "Gi1/0/27",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:40:41:f3:54"
+    },
+    {
+      "ifindex": 28,
+      "name": "Gi1/0/28",
+      "descr": "Gi1/0/28",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:d8:6c:66:9f"
+    },
+    {
+      "ifindex": 29,
+      "name": "Gi1/0/29",
+      "descr": "Gi1/0/29",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:bf:e0:e7:3d"
+    },
+    {
+      "ifindex": 30,
+      "name": "Gi1/0/30",
+      "descr": "Gi1/0/30",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:20:ad:0a:75"
+    },
+    {
+      "ifindex": 31,
+      "name": "Gi1/0/31",
+      "descr": "Gi1/0/31",
+      "alias": "printer 2F hall",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:03:24:1e:75"
+    },
+    {
+      "ifindex": 32,
+      "name": "Gi1/0/32",
+      "descr": "Gi1/0/32",
+      "alias": "esxi-01 vmnic0",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:10:a9:24:79"
+    },
+    {
+      "ifindex": 33,
+      "name": "Gi1/0/33",
+      "descr": "Gi1/0/33",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:f8:6d:43:f2"
+    },
+    {
+      "ifindex": 34,
+      "name": "Gi1/0/34",
+      "descr": "Gi1/0/34",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:f2:d0:61:30"
+    },
+    {
+      "ifindex": 35,
+      "name": "Gi1/0/35",
+      "descr": "Gi1/0/35",
+      "alias": "",
+      "oper": "down",
+      "speed_mbps": 1000,
+      "mac": "02:aa:dc:b5:d8:d2"
+    },
+    {
+      "ifindex": 36,
+      "name": "Gi1/0/36",
+      "descr": "Gi1/0/36",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:1b:32:1f:ce"
+    },
+    {
+      "ifindex": 37,
+      "name": "Gi1/0/37",
+      "descr": "Gi1/0/37",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:37:7f:62:61"
+    },
+    {
+      "ifindex": 38,
+      "name": "Gi1/0/38",
+      "descr": "Gi1/0/38",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:47:d8:5d:8e"
+    },
+    {
+      "ifindex": 39,
+      "name": "Gi1/0/39",
+      "descr": "Gi1/0/39",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:26:e2:32:19"
+    },
+    {
+      "ifindex": 40,
+      "name": "Gi1/0/40",
+      "descr": "Gi1/0/40",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:07:2f:79:55"
+    },
+    {
+      "ifindex": 41,
+      "name": "Gi1/0/41",
+      "descr": "Gi1/0/41",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:f6:6d:cd:1e"
+    },
+    {
+      "ifindex": 42,
+      "name": "Gi1/0/42",
+      "descr": "Gi1/0/42",
+      "alias": "CCTV lobby",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:01:c7:87:e8"
+    },
+    {
+      "ifindex": 43,
+      "name": "Gi1/0/43",
+      "descr": "Gi1/0/43",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:f9:4f:61:97"
+    },
+    {
+      "ifindex": 44,
+      "name": "Gi1/0/44",
+      "descr": "Gi1/0/44",
+      "alias": "desk-3F-02",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:1d:1f:a0:1d"
+    },
+    {
+      "ifindex": 45,
+      "name": "Gi1/0/45",
+      "descr": "Gi1/0/45",
+      "alias": "srv-db-02 eth0",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:f4:50:1d:29"
+    },
+    {
+      "ifindex": 46,
+      "name": "Gi1/0/46",
+      "descr": "Gi1/0/46",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:23:22:78:ce"
+    },
+    {
+      "ifindex": 47,
+      "name": "Gi1/0/47",
+      "descr": "Gi1/0/47",
+      "alias": "",
+      "oper": "down",
+      "speed_mbps": 1000,
+      "mac": "02:aa:7e:14:29:d6"
+    },
+    {
+      "ifindex": 48,
+      "name": "Gi1/0/48",
+      "descr": "Gi1/0/48",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:a1:85:68:a0"
+    },
+    {
+      "ifindex": 49,
+      "name": "Gi1/0/49",
+      "descr": "Gi1/0/49",
+      "alias": "uplink to rtr-edge-01",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:ca:43:99:ea"
+    },
+    {
+      "ifindex": 50,
+      "name": "Gi1/0/50",
+      "descr": "Gi1/0/50",
+      "alias": "uplink to rtr-edge-01",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "mac": "02:aa:25:04:ea:33"
+    }
+  ],
+  "mapping": [
+    {
+      "mac": "02:10:da:04:39:26",
+      "ip": "10.30.11.20",
+      "hostname": "voip-phone-44.voice.example",
+      "bridge_port": 2,
+      "ifindex": 2,
+      "ifname": "Gi1/0/2",
+      "alias": "IP phone 44",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:12:bd:4b:dc",
+      "ip": "10.30.11.21",
+      "hostname": "pc-ops-05.corp.example",
+      "bridge_port": 3,
+      "ifindex": 3,
+      "ifname": "Gi1/0/3",
+      "alias": "NOC-desk-5",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:15:9d:ba:14",
+      "ip": "10.30.12.22",
+      "hostname": "srv-backup-01.prod.example",
+      "bridge_port": 6,
+      "ifindex": 6,
+      "ifname": "Gi1/0/6",
+      "alias": "backup nic1",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:6b:7f:34:b5",
+      "ip": "10.30.14.23",
+      "hostname": "ups-mgmt-card.mgmt.example",
+      "bridge_port": 8,
+      "ifindex": 8,
+      "ifname": "Gi1/0/8",
+      "alias": "mgmt",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:d0:4f:79:53",
+      "ip": "10.30.11.24",
+      "hostname": "pc-sales-09.corp.example",
+      "bridge_port": 12,
+      "ifindex": 12,
+      "ifname": "Gi1/0/12",
+      "alias": "desk-1F-09",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:d3:0c:5b:aa",
+      "ip": "10.30.13.25",
+      "hostname": "kiosk-reception.corp.example",
+      "bridge_port": 13,
+      "ifindex": 13,
+      "ifname": "Gi1/0/13",
+      "alias": "reception",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:7f:88:51:37",
+      "ip": "10.30.13.26",
+      "hostname": "pc-eng-21.corp.example",
+      "bridge_port": 15,
+      "ifindex": 15,
+      "ifname": "Gi1/0/15",
+      "alias": "desk-4F-21",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:13:f0:71:66",
+      "ip": "10.30.13.27",
+      "hostname": "pc-finance-03.corp.example",
+      "bridge_port": 25,
+      "ifindex": 25,
+      "ifname": "Gi1/0/25",
+      "alias": "desk-2F-14",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:b3:9c:74:72",
+      "ip": "10.30.10.28",
+      "hostname": "printer-2f.corp.example",
+      "bridge_port": 31,
+      "ifindex": 31,
+      "ifname": "Gi1/0/31",
+      "alias": "printer 2F hall",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:62:cc:a8:8e",
+      "ip": "10.30.10.29",
+      "hostname": "esxi-01.lab.example",
+      "bridge_port": 32,
+      "ifindex": 32,
+      "ifname": "Gi1/0/32",
+      "alias": "esxi-01 vmnic0",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:8e:b3:cc:a9",
+      "ip": "10.30.10.30",
+      "hostname": "cam-lobby.sec.example",
+      "bridge_port": 42,
+      "ifindex": 42,
+      "ifname": "Gi1/0/42",
+      "alias": "CCTV lobby",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:3b:85:5b:87",
+      "ip": "10.30.10.31",
+      "hostname": "pc-hr-11.corp.example",
+      "bridge_port": 44,
+      "ifindex": 44,
+      "ifname": "Gi1/0/44",
+      "alias": "desk-3F-02",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:37:de:b0:a0",
+      "ip": "10.30.13.32",
+      "hostname": "srv-db-02.prod.example",
+      "bridge_port": 45,
+      "ifindex": 45,
+      "ifname": "Gi1/0/45",
+      "alias": "srv-db-02 eth0",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:10:3b:c5:61:82",
+      "ip": "10.30.10.33",
+      "hostname": "laptop-dev-07.corp.example",
+      "bridge_port": 46,
+      "ifindex": 46,
+      "ifname": "Gi1/0/46",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": null,
+      "lldp_remote_port": null
+    },
+    {
+      "mac": "02:bb:df:00:64:ba",
+      "ip": null,
+      "hostname": "rtr-edge-01",
+      "bridge_port": 49,
+      "ifindex": 49,
+      "ifname": "Gi1/0/49",
+      "alias": "uplink to rtr-edge-01",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": "rtr-edge-01",
+      "lldp_remote_port": "et-0/0/1"
+    },
+    {
+      "mac": "02:bb:dc:23:a9:a0",
+      "ip": null,
+      "hostname": "rtr-edge-01",
+      "bridge_port": 50,
+      "ifindex": 50,
+      "ifname": "Gi1/0/50",
+      "alias": "uplink to rtr-edge-01",
+      "oper": "up",
+      "speed_mbps": 1000,
+      "lldp_neighbor": "rtr-edge-01",
+      "lldp_remote_port": "et-0/0/2"
+    }
+  ],
+  "sensors": [
+    {
+      "index": "101",
+      "name": "Inlet temp",
+      "unit": "°C",
+      "reading": 30.1
+    },
+    {
+      "index": "102",
+      "name": "Hotspot temp",
+      "unit": "°C",
+      "reading": 59.7
+    },
+    {
+      "index": "103",
+      "name": "PSU1 power",
+      "unit": "W",
+      "reading": 305.0
+    },
+    {
+      "index": "104",
+      "name": "PSU2 power",
+      "unit": "W",
+      "reading": 197.0
+    },
+    {
+      "index": "105",
+      "name": "Fan tray 1",
+      "unit": "RPM",
+      "reading": 6307.0
+    }
+  ],
+  "mibs": [
+    {
+      "mib": "SNMPv2-MIB (system)",
+      "root": "1.3.6.1.2.1.1",
+      "sample": "1.3.6.1.2.1.1.1.0",
+      "value": "Cisco IOS XE 17.9.4, C9300-48P"
+    },
+    {
+      "mib": "IF-MIB (interfaces)",
+      "root": "1.3.6.1.2.1.2",
+      "sample": "1.3.6.1.2.1.2.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "BRIDGE-MIB (switching, FDB)",
+      "root": "1.3.6.1.2.1.17",
+      "sample": "1.3.6.1.2.1.17.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "ENTITY-MIB (inventory)",
+      "root": "1.3.6.1.2.1.47",
+      "sample": "1.3.6.1.2.1.47.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "ENTITY-SENSOR-MIB (temp/power/fan)",
+      "root": "1.3.6.1.2.1.99",
+      "sample": "1.3.6.1.2.1.99.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "Vendor enterprise MIBs",
+      "root": "1.3.6.1.4.1",
+      "sample": "1.3.6.1.4.1.9.1.0",
+      "value": "responding"
+    }
+  ]
+}

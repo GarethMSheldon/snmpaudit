@@ -1,0 +1,203 @@
+{
+  "schema": "snmpaudit/1",
+  "host": "198.51.100.1",
+  "port": 161,
+  "audited_at": "2026-12-12T09:00:00",
+  "elapsed_s": 3.7,
+  "best_version": "v2c",
+  "versions": {
+    "v1": "OK",
+    "v2c": "OK",
+    "v3": "not tried"
+  },
+  "error": null,
+  "system": {
+    "name": "rtr-edge-01",
+    "descr": "Juniper Networks MX204, JUNOS 23.2R1",
+    "objid": "1.3.6.1.4.1.2636.1.1.1.2.61",
+    "uptime": "596 days, 12:29:00.00",
+    "location": "DC1 Meet-Me Room",
+    "contact": "netops@example.com"
+  },
+  "vendor": "Juniper",
+  "inventory": [
+    {
+      "index": "1",
+      "name": "Juniper chassis",
+      "model": "MX204",
+      "serial": "SN9301537234"
+    },
+    {
+      "index": "2",
+      "name": "PSU 1",
+      "model": "PWR-550-AC",
+      "serial": "SN4734910807"
+    },
+    {
+      "index": "3",
+      "name": "Fan tray 1",
+      "model": "FAN-T1",
+      "serial": "SN2644847276"
+    }
+  ],
+  "interfaces": [
+    {
+      "ifindex": 1,
+      "name": "et-0/0/1",
+      "descr": "et-0/0/1",
+      "alias": "uplink to sw-core-01",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:1a:68:88:43"
+    },
+    {
+      "ifindex": 2,
+      "name": "et-0/0/2",
+      "descr": "et-0/0/2",
+      "alias": "uplink to sw-core-01",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:e0:f8:3e:0e"
+    },
+    {
+      "ifindex": 3,
+      "name": "et-0/0/3",
+      "descr": "et-0/0/3",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:7a:51:9f:07"
+    },
+    {
+      "ifindex": 4,
+      "name": "et-0/0/4",
+      "descr": "et-0/0/4",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:2f:73:3a:ec"
+    },
+    {
+      "ifindex": 5,
+      "name": "et-0/0/5",
+      "descr": "et-0/0/5",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:4e:ff:95:8b"
+    },
+    {
+      "ifindex": 6,
+      "name": "et-0/0/6",
+      "descr": "et-0/0/6",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:f7:f1:7c:e9"
+    },
+    {
+      "ifindex": 7,
+      "name": "et-0/0/7",
+      "descr": "et-0/0/7",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:c4:61:45:23"
+    },
+    {
+      "ifindex": 8,
+      "name": "et-0/0/8",
+      "descr": "et-0/0/8",
+      "alias": "",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "mac": "02:aa:d4:ae:88:01"
+    }
+  ],
+  "mapping": [
+    {
+      "mac": "02:cc:90:98:fa:4c",
+      "ip": "198.51.100.2",
+      "hostname": null,
+      "bridge_port": null,
+      "ifindex": 1,
+      "ifname": "et-0/0/1",
+      "alias": "uplink to sw-core-01",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "lldp_neighbor": "sw-core-01",
+      "lldp_remote_port": "Gi1/0/49"
+    },
+    {
+      "mac": "02:cc:e4:f7:b0:aa",
+      "ip": "198.51.100.3",
+      "hostname": null,
+      "bridge_port": null,
+      "ifindex": 2,
+      "ifname": "et-0/0/2",
+      "alias": "uplink to sw-core-01",
+      "oper": "up",
+      "speed_mbps": 100000,
+      "lldp_neighbor": "sw-core-01",
+      "lldp_remote_port": "Gi1/0/50"
+    }
+  ],
+  "sensors": [
+    {
+      "index": "101",
+      "name": "CPU temp",
+      "unit": "°C",
+      "reading": 66.5
+    },
+    {
+      "index": "102",
+      "name": "PSU1 power",
+      "unit": "W",
+      "reading": 497.0
+    },
+    {
+      "index": "103",
+      "name": "Fan RPM",
+      "unit": "RPM",
+      "reading": 4527.0
+    }
+  ],
+  "mibs": [
+    {
+      "mib": "SNMPv2-MIB (system)",
+      "root": "1.3.6.1.2.1.1",
+      "sample": "1.3.6.1.2.1.1.1.0",
+      "value": "Juniper Networks MX204, JUNOS 23.2R1"
+    },
+    {
+      "mib": "IF-MIB (interfaces)",
+      "root": "1.3.6.1.2.1.2",
+      "sample": "1.3.6.1.2.1.2.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "IP-MIB (ARP, routes)",
+      "root": "1.3.6.1.2.1.4",
+      "sample": "1.3.6.1.2.1.4.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "ENTITY-MIB (inventory)",
+      "root": "1.3.6.1.2.1.47",
+      "sample": "1.3.6.1.2.1.47.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "ENTITY-SENSOR-MIB (temp/power/fan)",
+      "root": "1.3.6.1.2.1.99",
+      "sample": "1.3.6.1.2.1.99.1.0",
+      "value": "responding"
+    },
+    {
+      "mib": "Vendor enterprise MIBs",
+      "root": "1.3.6.1.4.1",
+      "sample": "1.3.6.1.4.1.2636.1.0",
+      "value": "responding"
+    }
+  ]
+}

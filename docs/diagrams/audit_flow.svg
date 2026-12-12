@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 750" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+  <rect width="760" height="750" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a202c">audit() flow, one device</text>
+
+  <g stroke="#4a5568" stroke-width="1.6" marker-end="url(#arr)">
+    <line x1="330" y1="94" x2="330" y2="120"/>
+    <line x1="330" y1="164" x2="330" y2="190"/>
+    <line x1="330" y1="234" x2="330" y2="260"/>
+    <line x1="330" y1="304" x2="330" y2="330"/>
+    <line x1="330" y1="374" x2="330" y2="400"/>
+    <line x1="330" y1="444" x2="330" y2="470"/>
+    <line x1="330" y1="514" x2="330" y2="540"/>
+    <line x1="330" y1="584" x2="330" y2="610"/>
+    <line x1="330" y1="654" x2="330" y2="680"/>
+    <line x1="530" y1="212" x2="620" y2="212" stroke="#c53030"/>
+  </g>
+  <text x="572" y="206" text-anchor="middle" font-size="11" fill="#c53030">no</text>
+
+  <rect x="130" y="50" width="400" height="44" rx="22" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="330" y="77" text-anchor="middle" font-size="13" fill="#1a202c">audit(host, port, community, v3)</text>
+
+  <rect x="130" y="120" width="400" height="44" rx="6" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="330" y="147" text-anchor="middle" font-size="13" fill="#1a202c">Probe SNMP v1, v2c and v3 (GET sysDescr)</text>
+
+  <rect x="130" y="190" width="400" height="44" rx="6" fill="#fffaf0" stroke="#dd6b20" stroke-width="1.5"/>
+  <text x="330" y="217" text-anchor="middle" font-size="13" fill="#1a202c">Any version answered?</text>
+
+  <rect x="620" y="182" width="130" height="60" rx="6" fill="#fff5f5" stroke="#c53030" stroke-width="1.5"/>
+  <text x="685" y="206" text-anchor="middle" font-size="12" fill="#1a202c">Report error</text>
+  <text x="685" y="224" text-anchor="middle" font-size="11" fill="#4a5568">check ACL, community</text>
+
+  <rect x="130" y="260" width="400" height="44" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="330" y="287" text-anchor="middle" font-size="13" fill="#1a202c">System group: name, descr, objectID, uptime</text>
+
+  <rect x="130" y="330" width="400" height="44" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="330" y="357" text-anchor="middle" font-size="13" fill="#1a202c">ENTITY-MIB: model and serial inventory</text>
+
+  <rect x="130" y="400" width="400" height="44" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="330" y="427" text-anchor="middle" font-size="13" fill="#1a202c">IF-MIB: names, aliases, oper status, speed, MAC</text>
+
+  <rect x="130" y="470" width="400" height="44" rx="6" fill="#faf5ff" stroke="#6b46c1" stroke-width="1.5"/>
+  <text x="330" y="497" text-anchor="middle" font-size="13" fill="#1a202c">BRIDGE FDB, ARP, LLDP: build mapping rows</text>
+
+  <rect x="130" y="540" width="400" height="44" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="330" y="567" text-anchor="middle" font-size="13" fill="#1a202c">ENTITY-SENSOR-MIB: temp, power, fan readings</text>
+
+  <rect x="130" y="610" width="400" height="44" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="330" y="637" text-anchor="middle" font-size="13" fill="#1a202c">Probe MIB roots: which MIBs answer</text>
+
+  <rect x="130" y="680" width="400" height="44" rx="22" fill="#e2e8f0" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="330" y="707" text-anchor="middle" font-size="13" fill="#1a202c">Report dict, then JSON, CSV, MD, HTML, PDF</text>
+</svg>

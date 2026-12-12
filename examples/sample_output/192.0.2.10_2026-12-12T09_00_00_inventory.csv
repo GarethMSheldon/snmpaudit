@@ -1,0 +1,4 @@
+host,index,name,model,serial
+192.0.2.10,1,Cisco chassis,C9300-48P,SN7049001493
+192.0.2.10,2,PSU 1,PWR-550-AC,SN1546696950
+192.0.2.10,3,Fan tray 1,FAN-T1,SN9333798503

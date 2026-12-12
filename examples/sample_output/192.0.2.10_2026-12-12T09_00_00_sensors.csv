@@ -1,0 +1,6 @@
+host,index,name,unit,reading
+192.0.2.10,101,Inlet temp,°C,30.1
+192.0.2.10,102,Hotspot temp,°C,59.7
+192.0.2.10,103,PSU1 power,W,305.0
+192.0.2.10,104,PSU2 power,W,197.0
+192.0.2.10,105,Fan tray 1,RPM,6307.0

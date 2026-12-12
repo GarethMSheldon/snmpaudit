@@ -1,0 +1,4 @@
+host,index,name,unit,reading
+192.0.2.11,101,Inlet temp,°C,22.9
+192.0.2.11,102,PSU1 power,W,152.0
+192.0.2.11,103,Fan tray 1,RPM,6485.0

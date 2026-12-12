@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a202c">One report, many outputs</text>
+
+  <g stroke="#4a5568" stroke-width="1.5" fill="none" marker-end="url(#arr)">
+    <line x1="340" y1="190" x2="252" y2="80"/>
+    <line x1="340" y1="210" x2="252" y2="205"/>
+    <line x1="340" y1="230" x2="252" y2="335"/>
+    <line x1="560" y1="190" x2="648" y2="80"/>
+    <line x1="560" y1="210" x2="648" y2="205"/>
+    <line x1="560" y1="230" x2="648" y2="335"/>
+  </g>
+
+  <rect x="340" y="170" width="220" height="80" rx="8" fill="#fffaf0" stroke="#dd6b20" stroke-width="2"/>
+  <text x="450" y="200" text-anchor="middle" font-size="16" font-weight="bold" fill="#9c4221">report.json</text>
+  <text x="450" y="226" text-anchor="middle" font-size="12" fill="#2d3748">source of truth, schema snmpaudit/1</text>
+
+  <rect x="30" y="40" width="222" height="80" rx="8" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="141" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#276749">CSV (4 files)</text>
+  <text x="141" y="92" text-anchor="middle" font-size="12" fill="#2d3748">mapping, interfaces, sensors, inventory</text>
+
+  <rect x="30" y="170" width="222" height="70" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="141" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c5282">Markdown</text>
+  <text x="141" y="222" text-anchor="middle" font-size="12" fill="#2d3748">tickets, wikis, change notes</text>
+
+  <rect x="30" y="300" width="222" height="70" rx="8" fill="#faf5ff" stroke="#6b46c1" stroke-width="1.5"/>
+  <text x="141" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#44337a">HTML</text>
+  <text x="141" y="352" text-anchor="middle" font-size="12" fill="#2d3748">one file, opens in a browser</text>
+
+  <rect x="648" y="40" width="222" height="80" rx="8" fill="#fff5f5" stroke="#c53030" stroke-width="1.5"/>
+  <text x="759" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#9b2c2c">PDF</text>
+  <text x="759" y="92" text-anchor="middle" font-size="12" fill="#2d3748">landscape handover report</text>
+
+  <rect x="648" y="170" width="222" height="70" rx="8" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="759" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d3748">lookup</text>
+  <text x="759" y="222" text-anchor="middle" font-size="12" fill="#2d3748">find by IP, MAC, host, port</text>
+
+  <rect x="648" y="300" width="222" height="70" rx="8" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="759" y="330" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d3748">TUI tables</text>
+  <text x="759" y="352" text-anchor="middle" font-size="12" fill="#2d3748">search, browse, export</text>
+</svg>

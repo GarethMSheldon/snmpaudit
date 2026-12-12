@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+  <rect width="900" height="500" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a202c">How the mapping is joined</text>
+
+  <g stroke="#4a5568" stroke-width="1.4" fill="none" marker-end="url(#arr)">
+    <line x1="360" y1="89" x2="430" y2="260"/>
+    <line x1="360" y1="164" x2="430" y2="268"/>
+    <line x1="360" y1="239" x2="430" y2="276"/>
+    <line x1="360" y1="314" x2="430" y2="284"/>
+    <line x1="360" y1="389" x2="430" y2="292"/>
+    <line x1="360" y1="464" x2="430" y2="300"/>
+    <line x1="660" y1="280" x2="700" y2="280"/>
+  </g>
+
+  <rect x="30" y="60" width="330" height="58" rx="6" fill="#faf5ff" stroke="#6b46c1" stroke-width="1.5"/>
+  <text x="45" y="84" font-size="13" font-weight="bold" fill="#44337a">BRIDGE-MIB dot1dTpFdbPort</text>
+  <text x="45" y="104" font-size="12" fill="#2d3748">MAC to bridge port (learned MACs)</text>
+
+  <rect x="30" y="135" width="330" height="58" rx="6" fill="#faf5ff" stroke="#6b46c1" stroke-width="1.5"/>
+  <text x="45" y="159" font-size="13" font-weight="bold" fill="#44337a">BRIDGE-MIB dot1dBasePortIfIndex</text>
+  <text x="45" y="179" font-size="12" fill="#2d3748">bridge port to ifIndex</text>
+
+  <rect x="30" y="210" width="330" height="58" rx="6" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1.5"/>
+  <text x="45" y="234" font-size="13" font-weight="bold" fill="#2c5282">IF-MIB ifTable and ifXTable</text>
+  <text x="45" y="254" font-size="12" fill="#2d3748">ifIndex to name, alias, oper, Mbps</text>
+
+  <rect x="30" y="285" width="330" height="58" rx="6" fill="#f0fff4" stroke="#2f855a" stroke-width="1.5"/>
+  <text x="45" y="309" font-size="13" font-weight="bold" fill="#276749">IP-MIB ARP (ipNetToMediaTable)</text>
+  <text x="45" y="329" font-size="12" fill="#2d3748">MAC to IP address</text>
+
+  <rect x="30" y="360" width="330" height="58" rx="6" fill="#fffaf0" stroke="#dd6b20" stroke-width="1.5"/>
+  <text x="45" y="384" font-size="13" font-weight="bold" fill="#9c4221">LLDP-MIB lldpRemTable</text>
+  <text x="45" y="404" font-size="12" fill="#2d3748">local port to neighbour and remote port</text>
+
+  <rect x="30" y="435" width="330" height="58" rx="6" fill="#f7fafc" stroke="#4a5568" stroke-width="1.5"/>
+  <text x="45" y="459" font-size="13" font-weight="bold" fill="#2d3748">Reverse DNS (--resolve-names)</text>
+  <text x="45" y="479" font-size="12" fill="#2d3748">IP to hostname, optional</text>
+
+  <rect x="430" y="190" width="230" height="180" rx="8" fill="#ffffff" stroke="#1a202c" stroke-width="2"/>
+  <text x="545" y="218" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a202c">one mapping row</text>
+  <text x="545" y="244" text-anchor="middle" font-size="12" fill="#2d3748">MAC, IP, hostname</text>
+  <text x="545" y="264" text-anchor="middle" font-size="12" fill="#2d3748">bridge port, ifIndex, port name</text>
+  <text x="545" y="284" text-anchor="middle" font-size="12" fill="#2d3748">alias, oper status, speed</text>
+  <text x="545" y="304" text-anchor="middle" font-size="12" fill="#2d3748">LLDP neighbour and remote port</text>
+  <text x="545" y="346" text-anchor="middle" font-size="11" fill="#718096">key: MAC, then ifIndex</text>
+
+  <rect x="700" y="190" width="180" height="180" rx="8" fill="#f7fafc" stroke="#4a5568" stroke-width="2"/>
+  <text x="790" y="220" text-anchor="middle" font-size="14" font-weight="bold" fill="#2d3748">Used by</text>
+  <text x="790" y="248" text-anchor="middle" font-size="12" fill="#2d3748">lookup by IP, MAC,</text>
+  <text x="790" y="268" text-anchor="middle" font-size="12" fill="#2d3748">hostname or port</text>
+  <text x="790" y="296" text-anchor="middle" font-size="12" fill="#2d3748">CSV and TUI tables</text>
+  <text x="790" y="324" text-anchor="middle" font-size="12" fill="#2d3748">Markdown, HTML, PDF</text>
+</svg>

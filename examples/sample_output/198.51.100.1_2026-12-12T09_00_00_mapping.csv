@@ -1,0 +1,3 @@
+host,mac,ip,hostname,bridge_port,ifindex,ifname,alias,oper,speed_mbps,lldp_neighbor,lldp_remote_port
+198.51.100.1,02:cc:90:98:fa:4c,198.51.100.2,,,1,et-0/0/1,uplink to sw-core-01,up,100000,sw-core-01,Gi1/0/49
+198.51.100.1,02:cc:e4:f7:b0:aa,198.51.100.3,,,2,et-0/0/2,uplink to sw-core-01,up,100000,sw-core-01,Gi1/0/50

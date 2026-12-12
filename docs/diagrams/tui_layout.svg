@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+  <rect width="900" height="580" fill="#ffffff"/>
+  <text x="20" y="22" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#1a202c">snmpaudit TUI layout (terminal wireframe)</text>
+  <rect x="20" y="34" width="860" height="530" rx="6" fill="#1a202c"/>
+  <rect x="20" y="34" width="860" height="28" rx="6" fill="#2d3748"/>
+  <text x="34" y="53" font-size="13" fill="#e2e8f0">snmpaudit</text>
+  <text x="866" y="53" text-anchor="end" font-size="13" fill="#a0aec0">SNMP v2c   sw-acc-02</text>
+
+  <rect x="34" y="72" width="832" height="26" rx="3" fill="#2a3446"/>
+  <text x="44" y="90" font-size="13" fill="#e2e8f0">[ host / IP: 192.0.2.11 ]  [ port: 161 ]  [ community: ******** ]  [ Audit ]</text>
+
+  <text x="44" y="122" font-size="13" fill="#a0aec0">Overview    </text>
+  <rect x="150" y="106" width="92" height="22" rx="3" fill="#2b6cb0"/>
+  <text x="158" y="122" font-size="13" fill="#ffffff">Mapping</text>
+  <text x="252" y="122" font-size="13" fill="#a0aec0">Interfaces    Sensors    Inventory</text>
+
+  <text x="44" y="150" font-size="13" fill="#63b3ed">find: 10.20.11_</text>
+
+  <text x="44" y="176" font-size="12" fill="#f6ad55">MAC                IP            Hostname                    Port       ifIdx  Alias            Oper  Mbps</text>
+  <text x="44" y="196" font-size="12" fill="#e2e8f0">02:10:32:6a:6c:87 10.20.10.20   pc-finance-03.corp.example  ge-0/0/8   8      desk-2F-14       up    1000</text>
+  <text x="44" y="214" font-size="12" fill="#e2e8f0">02:10:50:7a:58:26 10.20.11.21   printer-2f.corp.example     ge-0/0/11  11     printer 2F hall  up    1000</text>
+  <text x="44" y="232" font-size="12" fill="#e2e8f0">02:10:01:d1:e6:f0 10.20.12.22   esxi-01.lab.example         ge-0/0/12  12     esxi-01 vmnic0   up    1000</text>
+  <text x="44" y="250" font-size="12" fill="#e2e8f0">02:10:10:76:93:90 10.20.13.23   cam-lobby.sec.example       ge-0/0/14  14     CCTV lobby       up    1000</text>
+  <text x="44" y="268" font-size="12" fill="#e2e8f0">02:10:5c:9a:02:e1 10.20.14.24   laptop-dev-07.corp.example  ge-0/0/16  16                      down  1000</text>
+
+  <text x="44" y="310" font-size="12" fill="#4a5568">  (illustrative: sample rows; the table filters live as you type in the find box)</text>
+
+  <rect x="34" y="520" width="832" height="22" rx="3" fill="#2d3748"/>
+  <text x="44" y="535" font-size="12" fill="#e2e8f0">Done: 16 mapped, 3 sensors, SNMP v2c, 0.8 s</text>
+  <text x="44" y="556" font-size="12" fill="#a0aec0">Ctrl+R Audit   Ctrl+F Search mapping   Ctrl+E Export   Ctrl+Q Quit</text>
+</svg>

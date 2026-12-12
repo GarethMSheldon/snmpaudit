@@ -1,0 +1,17 @@
+host,mac,ip,hostname,bridge_port,ifindex,ifname,alias,oper,speed_mbps,lldp_neighbor,lldp_remote_port
+192.0.2.10,02:10:da:04:39:26,10.30.11.20,voip-phone-44.voice.example,2,2,Gi1/0/2,IP phone 44,up,1000,,
+192.0.2.10,02:10:12:bd:4b:dc,10.30.11.21,pc-ops-05.corp.example,3,3,Gi1/0/3,NOC-desk-5,up,1000,,
+192.0.2.10,02:10:15:9d:ba:14,10.30.12.22,srv-backup-01.prod.example,6,6,Gi1/0/6,backup nic1,up,1000,,
+192.0.2.10,02:10:6b:7f:34:b5,10.30.14.23,ups-mgmt-card.mgmt.example,8,8,Gi1/0/8,mgmt,up,1000,,
+192.0.2.10,02:10:d0:4f:79:53,10.30.11.24,pc-sales-09.corp.example,12,12,Gi1/0/12,desk-1F-09,up,1000,,
+192.0.2.10,02:10:d3:0c:5b:aa,10.30.13.25,kiosk-reception.corp.example,13,13,Gi1/0/13,reception,up,1000,,
+192.0.2.10,02:10:7f:88:51:37,10.30.13.26,pc-eng-21.corp.example,15,15,Gi1/0/15,desk-4F-21,up,1000,,
+192.0.2.10,02:10:13:f0:71:66,10.30.13.27,pc-finance-03.corp.example,25,25,Gi1/0/25,desk-2F-14,up,1000,,
+192.0.2.10,02:10:b3:9c:74:72,10.30.10.28,printer-2f.corp.example,31,31,Gi1/0/31,printer 2F hall,up,1000,,
+192.0.2.10,02:10:62:cc:a8:8e,10.30.10.29,esxi-01.lab.example,32,32,Gi1/0/32,esxi-01 vmnic0,up,1000,,
+192.0.2.10,02:10:8e:b3:cc:a9,10.30.10.30,cam-lobby.sec.example,42,42,Gi1/0/42,CCTV lobby,up,1000,,
+192.0.2.10,02:10:3b:85:5b:87,10.30.10.31,pc-hr-11.corp.example,44,44,Gi1/0/44,desk-3F-02,up,1000,,
+192.0.2.10,02:10:37:de:b0:a0,10.30.13.32,srv-db-02.prod.example,45,45,Gi1/0/45,srv-db-02 eth0,up,1000,,
+192.0.2.10,02:10:3b:c5:61:82,10.30.10.33,laptop-dev-07.corp.example,46,46,Gi1/0/46,,up,1000,,
+192.0.2.10,02:bb:df:00:64:ba,,rtr-edge-01,49,49,Gi1/0/49,uplink to rtr-edge-01,up,1000,rtr-edge-01,et-0/0/1
+192.0.2.10,02:bb:dc:23:a9:a0,,rtr-edge-01,50,50,Gi1/0/50,uplink to rtr-edge-01,up,1000,rtr-edge-01,et-0/0/2

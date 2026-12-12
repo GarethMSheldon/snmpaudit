@@ -1,0 +1,4 @@
+host,index,name,model,serial
+192.0.2.11,1,Juniper chassis,EX4300-48T,SN5243939720
+192.0.2.11,2,PSU 1,PWR-550-AC,SN7625389037
+192.0.2.11,3,Fan tray 1,FAN-T1,SN2774884818

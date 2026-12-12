@@ -1,0 +1,6 @@
+host,name,vendor,model,role,location,snmp_community_env
+192.0.2.10,sw-core-01,Cisco,C9300-48P,core,DC1 Row-A Rack-01,SNMP_COMMUNITY_DC1
+192.0.2.11,sw-acc-02,Juniper,EX4300-48T,access,DC1 Row-B Rack-04,SNMP_COMMUNITY_DC1
+198.51.100.1,rtr-edge-01,Juniper,MX204,router,DC1 Meet-Me Room,SNMP_COMMUNITY_DC1
+203.0.113.20,ups-dc1-a,APC/Schneider,Smart-UPS SRT 3000,ups,DC1 Electrical Room A,SNMP_COMMUNITY_DC1
+203.0.113.99,dmz-fw-01,Fortinet,FortiGate 600F,firewall,DC1 DMZ rack,SNMP_COMMUNITY_DC1

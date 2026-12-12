@@ -1,0 +1,4 @@
+host,index,name,unit,reading
+198.51.100.1,101,CPU temp,°C,66.5
+198.51.100.1,102,PSU1 power,W,497.0
+198.51.100.1,103,Fan RPM,RPM,4527.0

@@ -1,0 +1,21 @@
+{
+  "schema": "snmpaudit/1",
+  "host": "203.0.113.99",
+  "port": 161,
+  "audited_at": "2026-12-12T09:00:00",
+  "elapsed_s": 4.2,
+  "best_version": null,
+  "versions": {
+    "v1": "no response: No SNMP response received before timeout",
+    "v2c": "no response: No SNMP response received before timeout",
+    "v3": "not tried"
+  },
+  "error": "No SNMP response on v1/v2c/v3. Check IP, port, community, ACLs and firewalls.",
+  "system": {},
+  "vendor": "",
+  "inventory": [],
+  "interfaces": [],
+  "mapping": [],
+  "sensors": [],
+  "mibs": []
+}

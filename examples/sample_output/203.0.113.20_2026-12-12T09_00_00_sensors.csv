@@ -1,0 +1,4 @@
+host,index,name,unit,reading
+203.0.113.20,101,Input voltage,V AC,237.6
+203.0.113.20,102,Battery temp,°C,24.9
+203.0.113.20,103,Load power,W,2058.0
