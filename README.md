@@ -4,7 +4,7 @@ A read-only SNMP audit tool for data-centre and network engineers. Point it at a
 
 - **Device info:** sysName, sysDescr, sysObjectID (with vendor), uptime, location, contact.
 - **Inventory:** chassis, PSU, fan and module models and serial numbers (ENTITY-MIB).
-- **Interfaces:** name, alias, admin/oper state, speed, MAC (IF-MIB).
+- **Interfaces:** name, alias, oper state, speed, MAC (IF-MIB).
 - **Port mapping:** which MAC, IP, hostname and LLDP neighbour sit behind each physical port (BRIDGE-MIB FDB, ARP, LLDP).
 - **Readings:** temperature, power and fan sensors (ENTITY-SENSOR-MIB).
 - **MIB coverage:** which MIB roots the device answers, so you know what else you can poll.
@@ -17,17 +17,103 @@ It never writes to a device. Only GET and GETNEXT are sent.
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/snmpaudit.git && cd snmpaudit
-python3 -m venv .venv && . .venv/bin/activate
-pip install -e ".[pdf]"            # pysnmp, textual, reportlab
+unzip snmpaudit-repo.zip && cd snmpaudit        # or: git clone <your-repo-url> && cd snmpaudit
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[pdf]"                         # pysnmp, textual, reportlab (PDF is optional)
 
-python -m snmpaudit demo           # no network needed: exports the bundled dummy audits
-python -m snmpaudit tui            # open the terminal UI
-python -m snmpaudit audit 192.0.2.11 -c "$SNMP_COMMUNITY" -o reports
-python -m snmpaudit lookup 10.20.11.21 reports/*.json
+snmpaudit demo                                  # no network needed: exports the bundled dummy audits
+snmpaudit tui                                   # open the terminal UI
+snmpaudit audit 192.0.2.11 -o reports           # audit a real device (community from $SNMP_COMMUNITY)
+snmpaudit lookup 10.20.11.21 reports/*.json     # find what sits behind an IP
 ```
 
-Demo output (from the bundled dummy data) is in [`examples/sample_output/`](examples/sample_output/).
+A venv is recommended. On Ubuntu and other recent distributions, system-wide `pip install` is blocked by PEP 668 ("externally managed environment").
+
+Demo output from the bundled dummy data is in [`examples/sample_output/`](examples/sample_output/).
+
+## How to use
+
+### 1. Set up
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[pdf]"          # drop [pdf] if you do not need PDF export
+snmpaudit --version
+```
+
+If you are not using the console script, `python -m snmpaudit <command>` works the same way.
+
+### 2. Try it without any devices
+
+```bash
+snmpaudit demo
+```
+
+This exports the bundled dummy audits to `examples/sample_output/` in every format. Open the `.html` or `.pdf` to see what a real report looks like.
+
+### 3. Use the terminal UI
+
+```bash
+export SNMP_COMMUNITY='your-read-community'
+snmpaudit tui
+```
+
+- Type a host or IP and press `Ctrl+R` (or Enter).
+- Tabs: **Overview**, **Mapping** (MAC, IP, hostname, port, LLDP neighbour), **Interfaces**, **Sensors**, **Inventory**.
+- `Ctrl+F` jumps to the mapping search. It filters as you type, so `10.20.11` or `ge-0/0/11` both work.
+- `Ctrl+E` writes JSON, CSV, Markdown, HTML and PDF to `./reports/`.
+- `Ctrl+Q` quits.
+
+### 4. Audit from the command line
+
+```bash
+snmpaudit audit 192.0.2.11 -v                        # all formats into ./reports, with progress
+snmpaudit audit 192.0.2.11 -f md,pdf -o /tmp/out     # only some formats, custom folder
+snmpaudit audit 198.51.100.1 --resolve-names         # reverse-DNS the IPs into hostnames
+snmpaudit audit 10.1.1.5 --v3-user netops            # SNMPv3; keys come from env vars
+```
+
+Keep secrets in environment variables so they stay out of shell history: `SNMP_COMMUNITY`, `SNMP_V3_AUTH`, `SNMP_V3_PRIV`.
+
+Exit codes: `0` success, `1` no SNMP response, `2` a requested format is unavailable (usually PDF without reportlab), `130` interrupted.
+
+### 5. Find an endpoint
+
+Lookups read saved JSON reports, so they work offline and across many audits:
+
+```bash
+snmpaudit lookup 10.20.11.21 reports/*.json          # by IP
+snmpaudit lookup 02:10:50:7a:58:26 reports/*.json    # by MAC (any spelling)
+snmpaudit lookup ge-0/0/11 reports/*.json --by port  # by port name
+snmpaudit lookup cam-lobby reports/*.json --by host  # by hostname or LLDP neighbour
+snmpaudit lookup printer reports/*.json --json       # machine-readable output
+```
+
+Real output from the dummy data:
+
+```
+192.0.2.11  ip=10.20.11.21  mac=02:10:50:7a:58:26  port=ge-0/0/11  alias=printer 2F hall  name=printer-2f.corp.example
+```
+
+### 6. Test over real SNMP without hardware
+
+```bash
+python3 -m venv .sim && .sim/bin/pip install snmpsim cryptography
+scripts/run_simulators.sh          # starts four simulated agents on 127.0.0.1:1161-1164
+# in a second terminal:
+snmpaudit audit 127.0.0.1 -p 1162 -c public
+```
+
+Ctrl+C in the first terminal stops the agents. The port table is in [docs/SIMULATOR.md](docs/SIMULATOR.md).
+
+### 7. Where to read more
+
+- [docs/USAGE.md](docs/USAGE.md): every option and TUI key.
+- [docs/MAPPING.md](docs/MAPPING.md): how ports, MACs and IPs are joined, and the assumptions behind them. Read this before trusting a port mapping on a new vendor.
+- [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md): no response, empty mapping, missing sensors.
+- [docs/SECURITY.md](docs/SECURITY.md): handling credentials and the sensitive report data.
+
+**Before using it on production gear:** test with a single read-only community from a management host, and check the output against the device's own `show mac address-table` or equivalent. The mapping is only as good as the device's SNMP support.
 
 ## What you can ask it
 
